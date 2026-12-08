@@ -1,0 +1,24 @@
+{
+    "name": "reskyu/laravel-log-summary",
+    "description": "Summarize and group duplicate Laravel log exceptions directly in your terminal.",
+    "keywords": ["laravel", "logs", "artisan", "debugging", "monitoring"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Reskyu\\LogSummary\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Reskyu\\LogSummary\\LogSummaryServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
